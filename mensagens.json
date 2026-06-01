@@ -1,0 +1,7 @@
+{
+  "saudacao": "Olá 👋 Qual é o seu nome?",
+  "boasVindas": "Olá {nome} 👋 Posso ajudar você novamente?",
+  "primeiroAcesso": "Prazer {nome} 😄 Agora você pode me fazer perguntas sobre programação.",
+  "naoEncontrado": "{nome}, ainda não aprendi responder isso 😅",
+  "digitando": "Digitando..."
+}
